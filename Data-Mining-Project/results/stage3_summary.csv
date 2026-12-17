@@ -1,0 +1,7 @@
+Setting,Model,Best params,CV F1 (mean +- std),Test Acc,Test Macro-F1
+with_flags,Baseline (majority),-,-,0.5082,0.2247
+with_flags,Decision Tree,"{'class_weight': None, 'criterion': 'gini', 'max_depth': 10, 'min_samples_leaf': 20}",0.8445 +- 0.0156,0.8687,0.8256
+with_flags,Random Forest,"{'class_weight': 'balanced', 'criterion': 'entropy', 'max_features': 0.5, 'min_samples_leaf': 1}",0.8691 +- 0.0076,0.8915,0.8547
+no_flags,Baseline (majority),-,-,0.5082,0.2247
+no_flags,Decision Tree,"{'class_weight': None, 'criterion': 'entropy', 'max_depth': 7, 'min_samples_leaf': 20}",0.6913 +- 0.0109,0.7257,0.6834
+no_flags,Random Forest,"{'class_weight': 'balanced', 'criterion': 'gini', 'max_features': 0.5, 'min_samples_leaf': 1}",0.7341 +- 0.0067,0.7512,0.7182
