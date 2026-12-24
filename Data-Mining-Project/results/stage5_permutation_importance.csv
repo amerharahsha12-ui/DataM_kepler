@@ -1,0 +1,297 @@
+Setting,Model,Feature,Importance
+with_flags,Decision Tree,koi_fpflag_nt,0.13332365904504512
+with_flags,Decision Tree,koi_fpflag_ss,0.15734956646630724
+with_flags,Decision Tree,koi_fpflag_co,0.12256141730398343
+with_flags,Decision Tree,koi_fpflag_ec,0.058744045742493256
+with_flags,Decision Tree,koi_period,0.008082285100983966
+with_flags,Decision Tree,koi_period_err1,0.0
+with_flags,Decision Tree,koi_period_err2,0.0009319670740717933
+with_flags,Decision Tree,koi_time0bk,0.0
+with_flags,Decision Tree,koi_time0bk_err1,0.008938490470000605
+with_flags,Decision Tree,koi_time0bk_err2,0.005982083933819016
+with_flags,Decision Tree,koi_impact,0.006462086517336441
+with_flags,Decision Tree,koi_impact_err1,-0.0008814238418158205
+with_flags,Decision Tree,koi_impact_err2,0.0
+with_flags,Decision Tree,koi_duration,0.004730078950070282
+with_flags,Decision Tree,koi_duration_err1,0.0
+with_flags,Decision Tree,koi_duration_err2,0.0
+with_flags,Decision Tree,koi_depth,0.0
+with_flags,Decision Tree,koi_depth_err1,0.0012035579916701122
+with_flags,Decision Tree,koi_depth_err2,0.0
+with_flags,Decision Tree,koi_prad,0.0027031733625277
+with_flags,Decision Tree,koi_prad_err1,0.05657637202833695
+with_flags,Decision Tree,koi_prad_err2,0.0
+with_flags,Decision Tree,koi_teq,0.0
+with_flags,Decision Tree,koi_insol,0.0
+with_flags,Decision Tree,koi_insol_err1,0.0
+with_flags,Decision Tree,koi_insol_err2,0.0
+with_flags,Decision Tree,koi_model_snr,0.12203102833189527
+with_flags,Decision Tree,koi_steff,0.0
+with_flags,Decision Tree,koi_steff_err1,0.0
+with_flags,Decision Tree,koi_steff_err2,0.009257376412939389
+with_flags,Decision Tree,koi_slogg,-0.0008036617505097654
+with_flags,Decision Tree,koi_slogg_err1,0.0
+with_flags,Decision Tree,koi_slogg_err2,0.0
+with_flags,Decision Tree,koi_srad,0.0
+with_flags,Decision Tree,koi_srad_err1,0.0
+with_flags,Decision Tree,koi_srad_err2,0.0010933085089372852
+with_flags,Decision Tree,ra,-3.3746715584281885e-05
+with_flags,Decision Tree,dec,6.92374810723595e-05
+with_flags,Decision Tree,koi_kepmag,0.0
+with_flags,Random Forest,koi_fpflag_nt,0.13615917562856997
+with_flags,Random Forest,koi_fpflag_ss,0.1572665679949088
+with_flags,Random Forest,koi_fpflag_co,0.12500100556609164
+with_flags,Random Forest,koi_fpflag_ec,0.06414881642906366
+with_flags,Random Forest,koi_period,0.006160439666577455
+with_flags,Random Forest,koi_period_err1,0.003170451204893654
+with_flags,Random Forest,koi_period_err2,0.004198885467873681
+with_flags,Random Forest,koi_time0bk,0.001851236649038679
+with_flags,Random Forest,koi_time0bk_err1,0.0029573013860360042
+with_flags,Random Forest,koi_time0bk_err2,0.00463595126557943
+with_flags,Random Forest,koi_impact,0.016197981969041188
+with_flags,Random Forest,koi_impact_err1,0.000695666547108198
+with_flags,Random Forest,koi_impact_err2,0.0009725867104463215
+with_flags,Random Forest,koi_duration,0.015090699229911264
+with_flags,Random Forest,koi_duration_err1,0.0010462204686123243
+with_flags,Random Forest,koi_duration_err2,0.0027410911017999194
+with_flags,Random Forest,koi_depth,0.003927431957222527
+with_flags,Random Forest,koi_depth_err1,0.0019102018077114535
+with_flags,Random Forest,koi_depth_err2,0.004143867778609989
+with_flags,Random Forest,koi_prad,0.03822258126522228
+with_flags,Random Forest,koi_prad_err1,0.0026348405661372086
+with_flags,Random Forest,koi_prad_err2,0.0009878319139071778
+with_flags,Random Forest,koi_teq,0.003440105099881263
+with_flags,Random Forest,koi_insol,0.0019112355259766622
+with_flags,Random Forest,koi_insol_err1,-0.000611236288356154
+with_flags,Random Forest,koi_insol_err2,0.00161476990567333
+with_flags,Random Forest,koi_model_snr,0.08555388519425024
+with_flags,Random Forest,koi_steff,-5.021651569564467e-05
+with_flags,Random Forest,koi_steff_err1,0.0025510250186167927
+with_flags,Random Forest,koi_steff_err2,0.0020946181399179808
+with_flags,Random Forest,koi_slogg,0.0031230391628334964
+with_flags,Random Forest,koi_slogg_err1,0.003441764477254072
+with_flags,Random Forest,koi_slogg_err2,-0.0003546506330269872
+with_flags,Random Forest,koi_srad,0.001592698866858766
+with_flags,Random Forest,koi_srad_err1,0.0009108852608184948
+with_flags,Random Forest,koi_srad_err2,0.002907865354953443
+with_flags,Random Forest,ra,0.0022313148990939836
+with_flags,Random Forest,dec,-2.2816286501936568e-05
+with_flags,Random Forest,koi_kepmag,0.006646642853323248
+with_flags,KNN,koi_fpflag_nt,0.08291441025828483
+with_flags,KNN,koi_fpflag_ss,0.019451485645026335
+with_flags,KNN,koi_fpflag_co,0.06118313804910057
+with_flags,KNN,koi_fpflag_ec,0.017214200166249048
+with_flags,KNN,koi_period,-0.0003287045401654809
+with_flags,KNN,koi_period_err1,-0.003043105031283877
+with_flags,KNN,koi_period_err2,-0.003043105031283877
+with_flags,KNN,koi_time0bk,-0.0013298419516203808
+with_flags,KNN,koi_time0bk_err1,-0.0012376386128092665
+with_flags,KNN,koi_time0bk_err2,-0.0012376386128092665
+with_flags,KNN,koi_impact,0.005495639403421138
+with_flags,KNN,koi_impact_err1,-0.003888112852358072
+with_flags,KNN,koi_impact_err2,0.0001528677786871824
+with_flags,KNN,koi_duration,0.010841637324994814
+with_flags,KNN,koi_duration_err1,0.0017640769617751962
+with_flags,KNN,koi_duration_err2,0.0017640769617751962
+with_flags,KNN,koi_depth,0.007045048305505119
+with_flags,KNN,koi_depth_err1,0.0008801438658522897
+with_flags,KNN,koi_depth_err2,0.0008801438658522897
+with_flags,KNN,koi_prad,0.008752711218081789
+with_flags,KNN,koi_prad_err1,-0.0010171875408345964
+with_flags,KNN,koi_prad_err2,0.002371019062581825
+with_flags,KNN,koi_teq,-0.0034458118001256866
+with_flags,KNN,koi_insol,-0.0035104579305156535
+with_flags,KNN,koi_insol_err1,-0.0035934178276789243
+with_flags,KNN,koi_insol_err2,-0.0022677886765379517
+with_flags,KNN,koi_model_snr,0.01560845966526656
+with_flags,KNN,koi_steff,-0.009339196103253067
+with_flags,KNN,koi_steff_err1,-0.0039300603582839485
+with_flags,KNN,koi_steff_err2,-0.009529663355347884
+with_flags,KNN,koi_slogg,-0.0041734669447961335
+with_flags,KNN,koi_slogg_err1,-0.00507003089006045
+with_flags,KNN,koi_slogg_err2,-0.011609130515901822
+with_flags,KNN,koi_srad,-0.00417780231414232
+with_flags,KNN,koi_srad_err1,-0.0034345157836157213
+with_flags,KNN,koi_srad_err2,-0.007235015528737831
+with_flags,KNN,ra,0.0008978405707054215
+with_flags,KNN,dec,-0.004955277730536167
+with_flags,KNN,koi_kepmag,-0.004407519048574527
+with_flags,Gaussian NB,koi_fpflag_nt,0.14577965801334958
+with_flags,Gaussian NB,koi_fpflag_ss,0.1292282198405274
+with_flags,Gaussian NB,koi_fpflag_co,0.11869410857683593
+with_flags,Gaussian NB,koi_fpflag_ec,0.06142342282693297
+with_flags,Gaussian NB,koi_period,0.005573814416689626
+with_flags,Gaussian NB,koi_period_err1,0.0009044585751370127
+with_flags,Gaussian NB,koi_period_err2,0.0
+with_flags,Gaussian NB,koi_time0bk,0.0031342085784191844
+with_flags,Gaussian NB,koi_time0bk_err1,0.0105197077545516
+with_flags,Gaussian NB,koi_time0bk_err2,0.0
+with_flags,Gaussian NB,koi_impact,0.0014803591292040896
+with_flags,Gaussian NB,koi_impact_err1,0.002175636879368814
+with_flags,Gaussian NB,koi_impact_err2,0.0
+with_flags,Gaussian NB,koi_duration,0.004032904465115605
+with_flags,Gaussian NB,koi_duration_err1,0.019973085958295122
+with_flags,Gaussian NB,koi_duration_err2,0.0
+with_flags,Gaussian NB,koi_depth,0.00347920328780702
+with_flags,Gaussian NB,koi_depth_err1,0.004970255152331948
+with_flags,Gaussian NB,koi_depth_err2,0.0
+with_flags,Gaussian NB,koi_prad,0.008225430282489888
+with_flags,Gaussian NB,koi_prad_err1,0.0063688409997028515
+with_flags,Gaussian NB,koi_prad_err2,0.0
+with_flags,Gaussian NB,koi_teq,0.003109623762212588
+with_flags,Gaussian NB,koi_insol,0.003106902743376916
+with_flags,Gaussian NB,koi_insol_err1,0.004091005809907511
+with_flags,Gaussian NB,koi_insol_err2,0.0
+with_flags,Gaussian NB,koi_model_snr,0.032543141949412234
+with_flags,Gaussian NB,koi_steff,-0.001370049695030806
+with_flags,Gaussian NB,koi_steff_err1,0.006513548516694034
+with_flags,Gaussian NB,koi_steff_err2,0.0
+with_flags,Gaussian NB,koi_slogg,-0.0008903575904502748
+with_flags,Gaussian NB,koi_slogg_err1,-0.0013005936928976113
+with_flags,Gaussian NB,koi_slogg_err2,0.0
+with_flags,Gaussian NB,koi_srad,-0.0008310355925511103
+with_flags,Gaussian NB,koi_srad_err1,0.0006653263429981071
+with_flags,Gaussian NB,koi_srad_err2,0.0
+with_flags,Gaussian NB,ra,0.0021151027744143016
+with_flags,Gaussian NB,dec,-0.001442602494993006
+with_flags,Gaussian NB,koi_kepmag,6.249956560180347e-05
+no_flags,Decision Tree,koi_period,0.06328039238867886
+no_flags,Decision Tree,koi_period_err1,0.0
+no_flags,Decision Tree,koi_period_err2,-0.0017608591257725847
+no_flags,Decision Tree,koi_time0bk,0.008433866852037586
+no_flags,Decision Tree,koi_time0bk_err1,0.00021270495128863364
+no_flags,Decision Tree,koi_time0bk_err2,-0.0022266508940144147
+no_flags,Decision Tree,koi_impact,0.017142884775791588
+no_flags,Decision Tree,koi_impact_err1,0.0
+no_flags,Decision Tree,koi_impact_err2,0.003999325954859712
+no_flags,Decision Tree,koi_duration,0.0022395363514982614
+no_flags,Decision Tree,koi_duration_err1,0.014069778374160713
+no_flags,Decision Tree,koi_duration_err2,0.01557871710909654
+no_flags,Decision Tree,koi_depth,-0.00037792599694665976
+no_flags,Decision Tree,koi_depth_err1,0.0
+no_flags,Decision Tree,koi_depth_err2,-0.0009805719649781052
+no_flags,Decision Tree,koi_prad,0.10547894559357171
+no_flags,Decision Tree,koi_prad_err1,-0.0026402412846062372
+no_flags,Decision Tree,koi_prad_err2,0.0
+no_flags,Decision Tree,koi_teq,0.003993662877854032
+no_flags,Decision Tree,koi_insol,0.031230725752528575
+no_flags,Decision Tree,koi_insol_err1,0.0
+no_flags,Decision Tree,koi_insol_err2,0.0
+no_flags,Decision Tree,koi_model_snr,0.11454076021243027
+no_flags,Decision Tree,koi_steff,0.00043946104212204683
+no_flags,Decision Tree,koi_steff_err1,0.021503421965595605
+no_flags,Decision Tree,koi_steff_err2,0.0007540810029668555
+no_flags,Decision Tree,koi_slogg,0.0
+no_flags,Decision Tree,koi_slogg_err1,-8.873321917630683e-05
+no_flags,Decision Tree,koi_slogg_err2,0.0
+no_flags,Decision Tree,koi_srad,0.0
+no_flags,Decision Tree,koi_srad_err1,0.0
+no_flags,Decision Tree,koi_srad_err2,0.0
+no_flags,Decision Tree,ra,-0.000490617170787433
+no_flags,Decision Tree,dec,0.0
+no_flags,Decision Tree,koi_kepmag,0.0
+no_flags,Random Forest,koi_period,0.020921342556152734
+no_flags,Random Forest,koi_period_err1,-0.0009417259243770682
+no_flags,Random Forest,koi_period_err2,-0.000278377472205471
+no_flags,Random Forest,koi_time0bk,-0.00250648017411772
+no_flags,Random Forest,koi_time0bk_err1,-0.0045529607805107845
+no_flags,Random Forest,koi_time0bk_err2,-0.005110600868036064
+no_flags,Random Forest,koi_impact,0.02079405628936328
+no_flags,Random Forest,koi_impact_err1,-0.0029838116717532228
+no_flags,Random Forest,koi_impact_err2,-0.0015291201788418586
+no_flags,Random Forest,koi_duration,0.011038628970402652
+no_flags,Random Forest,koi_duration_err1,0.002767752186807504
+no_flags,Random Forest,koi_duration_err2,0.004354391233433286
+no_flags,Random Forest,koi_depth,-0.0022318642015421884
+no_flags,Random Forest,koi_depth_err1,0.0013010870885181158
+no_flags,Random Forest,koi_depth_err2,-0.006064314643046987
+no_flags,Random Forest,koi_prad,0.05553429835461201
+no_flags,Random Forest,koi_prad_err1,-0.002069516880544675
+no_flags,Random Forest,koi_prad_err2,-0.004682856182563788
+no_flags,Random Forest,koi_teq,-0.0007982783418364559
+no_flags,Random Forest,koi_insol,-0.0007425643593273468
+no_flags,Random Forest,koi_insol_err1,0.0037464485965908014
+no_flags,Random Forest,koi_insol_err2,0.00037348546355284726
+no_flags,Random Forest,koi_model_snr,0.08651328834897815
+no_flags,Random Forest,koi_steff,-0.0002989713222150803
+no_flags,Random Forest,koi_steff_err1,0.0021342040659616535
+no_flags,Random Forest,koi_steff_err2,-0.0016503260775650118
+no_flags,Random Forest,koi_slogg,-0.0014367586729908122
+no_flags,Random Forest,koi_slogg_err1,-0.0027069989716038355
+no_flags,Random Forest,koi_slogg_err2,-0.0008793527845849525
+no_flags,Random Forest,koi_srad,-0.003664493116387424
+no_flags,Random Forest,koi_srad_err1,-0.00127290908192359
+no_flags,Random Forest,koi_srad_err2,-0.0008692248389330582
+no_flags,Random Forest,ra,-0.0018919537372683037
+no_flags,Random Forest,dec,-0.0028590686670961095
+no_flags,Random Forest,koi_kepmag,0.000176735925304794
+no_flags,KNN,koi_period,0.0021436679772796397
+no_flags,KNN,koi_period_err1,-0.002282524472859815
+no_flags,KNN,koi_period_err2,-0.002282524472859815
+no_flags,KNN,koi_time0bk,0.002504178270745272
+no_flags,KNN,koi_time0bk_err1,0.0021059446703667107
+no_flags,KNN,koi_time0bk_err2,0.0021059446703667107
+no_flags,KNN,koi_impact,0.010594301395513494
+no_flags,KNN,koi_impact_err1,0.00812303645349034
+no_flags,KNN,koi_impact_err2,0.00935237125800763
+no_flags,KNN,koi_duration,0.010187136359432048
+no_flags,KNN,koi_duration_err1,0.0050786968878825944
+no_flags,KNN,koi_duration_err2,0.0050786968878825944
+no_flags,KNN,koi_depth,0.003545116282616967
+no_flags,KNN,koi_depth_err1,0.006052057955119405
+no_flags,KNN,koi_depth_err2,0.006052057955119405
+no_flags,KNN,koi_prad,0.009943899074594576
+no_flags,KNN,koi_prad_err1,0.0027959485168932543
+no_flags,KNN,koi_prad_err2,0.0006007482503029404
+no_flags,KNN,koi_teq,0.005125138541916574
+no_flags,KNN,koi_insol,0.004956284323671223
+no_flags,KNN,koi_insol_err1,0.0017160690766312215
+no_flags,KNN,koi_insol_err2,0.000725114828593465
+no_flags,KNN,koi_model_snr,0.017056371422007176
+no_flags,KNN,koi_steff,-0.0030626290441643556
+no_flags,KNN,koi_steff_err1,-0.004514094128218271
+no_flags,KNN,koi_steff_err2,-0.0029579848067362914
+no_flags,KNN,koi_slogg,-0.008633472972387724
+no_flags,KNN,koi_slogg_err1,-0.0031790303374819584
+no_flags,KNN,koi_slogg_err2,-0.0015941860601385248
+no_flags,KNN,koi_srad,-0.004189689422576226
+no_flags,KNN,koi_srad_err1,-0.0006436683003380406
+no_flags,KNN,koi_srad_err2,-0.00027744018860962336
+no_flags,KNN,ra,0.004672043035372308
+no_flags,KNN,dec,0.0006055944515847122
+no_flags,KNN,koi_kepmag,0.0015972868190730406
+no_flags,Gaussian NB,koi_period,0.00706097835428573
+no_flags,Gaussian NB,koi_period_err1,0.0056175918138860245
+no_flags,Gaussian NB,koi_period_err2,0.0
+no_flags,Gaussian NB,koi_time0bk,0.002155960677087587
+no_flags,Gaussian NB,koi_time0bk_err1,-5.6787080920295276e-05
+no_flags,Gaussian NB,koi_time0bk_err2,0.0
+no_flags,Gaussian NB,koi_impact,0.005109156198013054
+no_flags,Gaussian NB,koi_impact_err1,0.0026559247616428474
+no_flags,Gaussian NB,koi_impact_err2,0.0
+no_flags,Gaussian NB,koi_duration,0.004449225413714985
+no_flags,Gaussian NB,koi_duration_err1,0.009575115605483376
+no_flags,Gaussian NB,koi_duration_err2,0.0
+no_flags,Gaussian NB,koi_depth,0.0002374876586301755
+no_flags,Gaussian NB,koi_depth_err1,0.0030575177473148862
+no_flags,Gaussian NB,koi_depth_err2,0.0
+no_flags,Gaussian NB,koi_prad,0.007636036966453608
+no_flags,Gaussian NB,koi_prad_err1,0.004449112388312903
+no_flags,Gaussian NB,koi_prad_err2,0.0
+no_flags,Gaussian NB,koi_teq,0.004021285609187719
+no_flags,Gaussian NB,koi_insol,0.004094643882687865
+no_flags,Gaussian NB,koi_insol_err1,0.0053578643310938315
+no_flags,Gaussian NB,koi_insol_err2,0.0
+no_flags,Gaussian NB,koi_model_snr,0.02051223631428888
+no_flags,Gaussian NB,koi_steff,0.0035408973738581873
+no_flags,Gaussian NB,koi_steff_err1,0.004852384002917409
+no_flags,Gaussian NB,koi_steff_err2,0.0
+no_flags,Gaussian NB,koi_slogg,0.0008274502570374432
+no_flags,Gaussian NB,koi_slogg_err1,4.790345482552638e-06
+no_flags,Gaussian NB,koi_slogg_err2,0.0
+no_flags,Gaussian NB,koi_srad,0.0003069509083682864
+no_flags,Gaussian NB,koi_srad_err1,0.0009460790697784271
+no_flags,Gaussian NB,koi_srad_err2,0.0
+no_flags,Gaussian NB,ra,0.0039347067584982074
+no_flags,Gaussian NB,dec,0.001138545743706898
+no_flags,Gaussian NB,koi_kepmag,0.002234062412186444
