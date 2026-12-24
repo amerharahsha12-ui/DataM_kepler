@@ -1,0 +1,5 @@
+Setting,Model,Best params,CV F1 (mean +- std),Test Acc,Test Macro-F1
+with_flags,KNN,"{'transform': 'quantile', 'distance': 'Euclidean', 'n_neighbors': 11, 'weights': 'distance'}",0.8198 +- 0.0082,0.8437,0.7976
+with_flags,Gaussian NB,"{'transform': 'quantile', 'drop_err2': True, 'var_smoothing': 0.01, 'priors': 'empirical'}",0.8290 +- 0.0136,0.8687,0.8249
+no_flags,KNN,"{'transform': 'quantile', 'distance': 'Manhattan', 'n_neighbors': 9, 'weights': 'uniform'}",0.7031 +- 0.0071,0.7501,0.7041
+no_flags,Gaussian NB,"{'transform': 'quantile', 'drop_err2': True, 'var_smoothing': 1e-09, 'priors': 'empirical'}",0.6414 +- 0.0113,0.6427,0.6293

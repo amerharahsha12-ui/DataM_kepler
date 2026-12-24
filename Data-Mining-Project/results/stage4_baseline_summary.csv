@@ -1,0 +1,5 @@
+Setting,Model,Best params,CV F1 (mean +- std),Test Acc,Test Macro-F1
+with_flags,KNN,"{'distance': 'Manhattan (p=1)', 'n_neighbors': 11, 'weights': 'distance'}",0.8015 +- 0.0102,0.8325,0.7809
+with_flags,Gaussian NB,"{'var_smoothing': 0.001, 'priors': 'empirical'}",0.6779 +- 0.0127,0.7469,0.6438
+no_flags,KNN,"{'distance': 'Manhattan (p=1)', 'n_neighbors': 15, 'weights': 'uniform'}",0.6482 +- 0.0065,0.7007,0.644
+no_flags,Gaussian NB,"{'var_smoothing': 1e-08, 'priors': 'empirical'}",0.4080 +- 0.0168,0.4163,0.3778

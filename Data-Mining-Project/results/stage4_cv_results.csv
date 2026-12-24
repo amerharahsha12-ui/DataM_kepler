@@ -1,0 +1,305 @@
+Setting,Model,transform,distance,n_neighbors,weights,CV Macro-F1 mean,CV Macro-F1 std,drop_err2,var_smoothing,priors
+with_flags,KNN,yeo-johnson,Manhattan,5.0,uniform,0.7876973540644793,0.004877728390714368,,,
+with_flags,KNN,yeo-johnson,Manhattan,5.0,distance,0.7909572523982498,0.005387241901926199,,,
+with_flags,KNN,yeo-johnson,Manhattan,9.0,uniform,0.7963376821976184,0.006925842832011963,,,
+with_flags,KNN,yeo-johnson,Manhattan,9.0,distance,0.7996501070579859,0.00826364341791892,,,
+with_flags,KNN,yeo-johnson,Manhattan,11.0,uniform,0.7976627442395666,0.005185365222182324,,,
+with_flags,KNN,yeo-johnson,Manhattan,11.0,distance,0.8005765364221122,0.007155834682912173,,,
+with_flags,KNN,yeo-johnson,Manhattan,15.0,uniform,0.7945967327300552,0.0075247062874831995,,,
+with_flags,KNN,yeo-johnson,Manhattan,15.0,distance,0.7975952607379758,0.006437368637449694,,,
+with_flags,KNN,yeo-johnson,Manhattan,21.0,uniform,0.7904651001477945,0.008533576294047888,,,
+with_flags,KNN,yeo-johnson,Manhattan,21.0,distance,0.7943189932891158,0.008139934705410476,,,
+with_flags,KNN,yeo-johnson,Manhattan,31.0,uniform,0.7883435859448659,0.012694574846919373,,,
+with_flags,KNN,yeo-johnson,Manhattan,31.0,distance,0.7920271081423091,0.012704770813760828,,,
+with_flags,KNN,yeo-johnson,Euclidean,5.0,uniform,0.812240015822707,0.013707391927952546,,,
+with_flags,KNN,yeo-johnson,Euclidean,5.0,distance,0.8135399423103911,0.013031732810175266,,,
+with_flags,KNN,yeo-johnson,Euclidean,9.0,uniform,0.8139301431609646,0.006928092873549529,,,
+with_flags,KNN,yeo-johnson,Euclidean,9.0,distance,0.8154849924067099,0.007952806841993154,,,
+with_flags,KNN,yeo-johnson,Euclidean,11.0,uniform,0.8127689582424477,0.009428404530559535,,,
+with_flags,KNN,yeo-johnson,Euclidean,11.0,distance,0.8156370931217017,0.011525914077694736,,,
+with_flags,KNN,yeo-johnson,Euclidean,15.0,uniform,0.8126006165300117,0.009555841499296067,,,
+with_flags,KNN,yeo-johnson,Euclidean,15.0,distance,0.8140178672024154,0.00957268128435535,,,
+with_flags,KNN,yeo-johnson,Euclidean,21.0,uniform,0.8079200999992894,0.011663251501465119,,,
+with_flags,KNN,yeo-johnson,Euclidean,21.0,distance,0.809786363651801,0.011456898491561975,,,
+with_flags,KNN,yeo-johnson,Euclidean,31.0,uniform,0.8048093352278197,0.006601566149843842,,,
+with_flags,KNN,yeo-johnson,Euclidean,31.0,distance,0.8065006736241539,0.006376721458412782,,,
+with_flags,KNN,yeo-johnson,Mahalanobis,5.0,uniform,0.8009942624152302,0.011453494541340802,,,
+with_flags,KNN,yeo-johnson,Mahalanobis,5.0,distance,0.8023617789646671,0.011754706892681408,,,
+with_flags,KNN,yeo-johnson,Mahalanobis,9.0,uniform,0.8065590022336078,0.010797204261400312,,,
+with_flags,KNN,yeo-johnson,Mahalanobis,9.0,distance,0.8092342436207384,0.011130415907959176,,,
+with_flags,KNN,yeo-johnson,Mahalanobis,11.0,uniform,0.8068502499054103,0.00989442332194786,,,
+with_flags,KNN,yeo-johnson,Mahalanobis,11.0,distance,0.8098272770466906,0.012206029915754002,,,
+with_flags,KNN,yeo-johnson,Mahalanobis,15.0,uniform,0.8029853673810632,0.013688591671066973,,,
+with_flags,KNN,yeo-johnson,Mahalanobis,15.0,distance,0.804941604940374,0.013912324211829169,,,
+with_flags,KNN,yeo-johnson,Mahalanobis,21.0,uniform,0.8088628677628499,0.00915635502801845,,,
+with_flags,KNN,yeo-johnson,Mahalanobis,21.0,distance,0.8112343619433913,0.008929178172503681,,,
+with_flags,KNN,yeo-johnson,Mahalanobis,31.0,uniform,0.8024527728905305,0.006819750297355165,,,
+with_flags,KNN,yeo-johnson,Mahalanobis,31.0,distance,0.805391750263525,0.007049641874428385,,,
+with_flags,KNN,quantile,Manhattan,5.0,uniform,0.7887445689678276,0.008017423371236506,,,
+with_flags,KNN,quantile,Manhattan,5.0,distance,0.7918696226869393,0.007700605319796681,,,
+with_flags,KNN,quantile,Manhattan,9.0,uniform,0.7988858252594697,0.0013821404826286313,,,
+with_flags,KNN,quantile,Manhattan,9.0,distance,0.802242958512777,0.002948113608517802,,,
+with_flags,KNN,quantile,Manhattan,11.0,uniform,0.7979002385703751,0.004417366511710711,,,
+with_flags,KNN,quantile,Manhattan,11.0,distance,0.7982036183354941,0.0044573016235235985,,,
+with_flags,KNN,quantile,Manhattan,15.0,uniform,0.7993507312742023,0.007428084141033137,,,
+with_flags,KNN,quantile,Manhattan,15.0,distance,0.8006794376489414,0.007482412053162809,,,
+with_flags,KNN,quantile,Manhattan,21.0,uniform,0.7937196268225504,0.00816741029663385,,,
+with_flags,KNN,quantile,Manhattan,21.0,distance,0.7961444327124789,0.007807102199181614,,,
+with_flags,KNN,quantile,Manhattan,31.0,uniform,0.7838263008051621,0.00854466708625266,,,
+with_flags,KNN,quantile,Manhattan,31.0,distance,0.7868368881410256,0.009640327450751248,,,
+with_flags,KNN,quantile,Euclidean,5.0,uniform,0.8139149358944708,0.011323484942807275,,,
+with_flags,KNN,quantile,Euclidean,5.0,distance,0.8152955098749468,0.010855034224199415,,,
+with_flags,KNN,quantile,Euclidean,9.0,uniform,0.8176683793452441,0.009312616513242436,,,
+with_flags,KNN,quantile,Euclidean,9.0,distance,0.8191212834726983,0.007977942283418017,,,
+with_flags,KNN,quantile,Euclidean,11.0,uniform,0.8178281357850545,0.007666674710138121,,,
+with_flags,KNN,quantile,Euclidean,11.0,distance,0.8197890521809985,0.008223732217029541,,,
+with_flags,KNN,quantile,Euclidean,15.0,uniform,0.812515728985149,0.006373875601539743,,,
+with_flags,KNN,quantile,Euclidean,15.0,distance,0.8145335894864949,0.00632225034343557,,,
+with_flags,KNN,quantile,Euclidean,21.0,uniform,0.8107089969648584,0.00871436611857729,,,
+with_flags,KNN,quantile,Euclidean,21.0,distance,0.8128786633140278,0.00963708849873388,,,
+with_flags,KNN,quantile,Euclidean,31.0,uniform,0.8024639597313723,0.011360993088499168,,,
+with_flags,KNN,quantile,Euclidean,31.0,distance,0.8050340603535178,0.010905923766008872,,,
+with_flags,KNN,quantile,Mahalanobis,5.0,uniform,0.7982169360505311,0.008601926463484098,,,
+with_flags,KNN,quantile,Mahalanobis,5.0,distance,0.7996418681154985,0.01237679064833671,,,
+with_flags,KNN,quantile,Mahalanobis,9.0,uniform,0.8039351455011436,0.009346999085888145,,,
+with_flags,KNN,quantile,Mahalanobis,9.0,distance,0.8056122158162706,0.010922094063686117,,,
+with_flags,KNN,quantile,Mahalanobis,11.0,uniform,0.8078590501136034,0.00756458104766691,,,
+with_flags,KNN,quantile,Mahalanobis,11.0,distance,0.8077621968881143,0.008832517634866033,,,
+with_flags,KNN,quantile,Mahalanobis,15.0,uniform,0.8046967110503426,0.008105762800927207,,,
+with_flags,KNN,quantile,Mahalanobis,15.0,distance,0.8055518160805237,0.009555683143186798,,,
+with_flags,KNN,quantile,Mahalanobis,21.0,uniform,0.7984625471302549,0.008967312699119556,,,
+with_flags,KNN,quantile,Mahalanobis,21.0,distance,0.7990655922290049,0.007808393798307621,,,
+with_flags,KNN,quantile,Mahalanobis,31.0,uniform,0.7924378062346116,0.009236730834174697,,,
+with_flags,KNN,quantile,Mahalanobis,31.0,distance,0.796083799176198,0.00833191801619836,,,
+with_flags,Gaussian NB,yeo-johnson,,,,0.5431190754684069,0.0016331487164519876,False,1e-09,empirical
+with_flags,Gaussian NB,yeo-johnson,,,,0.5423474192954211,0.001126484370725997,False,1e-09,equal
+with_flags,Gaussian NB,yeo-johnson,,,,0.5755548415692409,0.01820685655883189,False,1e-08,empirical
+with_flags,Gaussian NB,yeo-johnson,,,,0.5754788351961688,0.01804761505607888,False,1e-08,equal
+with_flags,Gaussian NB,yeo-johnson,,,,0.6727203834010115,0.013083809131189604,False,1e-07,empirical
+with_flags,Gaussian NB,yeo-johnson,,,,0.6719635737660297,0.013539743879918078,False,1e-07,equal
+with_flags,Gaussian NB,yeo-johnson,,,,0.7518475638870391,0.008849302389472024,False,1e-06,empirical
+with_flags,Gaussian NB,yeo-johnson,,,,0.7510901252751123,0.008732143196920034,False,1e-06,equal
+with_flags,Gaussian NB,yeo-johnson,,,,0.8046850427710851,0.005899828217571939,False,1e-05,empirical
+with_flags,Gaussian NB,yeo-johnson,,,,0.8051331607580339,0.005618965090372095,False,1e-05,equal
+with_flags,Gaussian NB,yeo-johnson,,,,0.8217951257822037,0.014569552428690123,False,0.0001,empirical
+with_flags,Gaussian NB,yeo-johnson,,,,0.8221331162760755,0.014589423993439836,False,0.0001,equal
+with_flags,Gaussian NB,yeo-johnson,,,,0.8238173602752725,0.015357063270952757,False,0.001,empirical
+with_flags,Gaussian NB,yeo-johnson,,,,0.8248777604125959,0.015376819881678232,False,0.001,equal
+with_flags,Gaussian NB,yeo-johnson,,,,0.8100986114670183,0.0165350542374223,False,0.01,empirical
+with_flags,Gaussian NB,yeo-johnson,,,,0.8114130056919686,0.01798440674339339,False,0.01,equal
+with_flags,Gaussian NB,yeo-johnson,,,,0.7939324632567494,0.011725461143213997,False,0.1,empirical
+with_flags,Gaussian NB,yeo-johnson,,,,0.7950383170605564,0.011130932550153542,False,0.1,equal
+with_flags,Gaussian NB,yeo-johnson,,,,0.6107529929473259,0.007734492099093051,False,1.0,empirical
+with_flags,Gaussian NB,yeo-johnson,,,,0.5887648828323127,0.0064641598737591064,False,1.0,equal
+with_flags,Gaussian NB,yeo-johnson,,,,0.5421723826854251,0.002009212232130342,True,1e-09,empirical
+with_flags,Gaussian NB,yeo-johnson,,,,0.540758747395358,0.003110817488352336,True,1e-09,equal
+with_flags,Gaussian NB,yeo-johnson,,,,0.5449973075741166,0.0009042679747976335,True,1e-08,empirical
+with_flags,Gaussian NB,yeo-johnson,,,,0.5445691690225821,0.0011602431834244343,True,1e-08,equal
+with_flags,Gaussian NB,yeo-johnson,,,,0.5460246209565323,0.0008890284559406915,True,1e-07,empirical
+with_flags,Gaussian NB,yeo-johnson,,,,0.5459406410415616,0.0008901599767338188,True,1e-07,equal
+with_flags,Gaussian NB,yeo-johnson,,,,0.5484584176127545,0.0027184067025388284,True,1e-06,empirical
+with_flags,Gaussian NB,yeo-johnson,,,,0.5485023261323004,0.0027771660066924623,True,1e-06,equal
+with_flags,Gaussian NB,yeo-johnson,,,,0.645273849957906,0.023609502238630533,True,1e-05,empirical
+with_flags,Gaussian NB,yeo-johnson,,,,0.6452398293672762,0.023034584958994887,True,1e-05,equal
+with_flags,Gaussian NB,yeo-johnson,,,,0.7673652825007371,0.011039934998746946,True,0.0001,empirical
+with_flags,Gaussian NB,yeo-johnson,,,,0.7670995396720779,0.010809419676375075,True,0.0001,equal
+with_flags,Gaussian NB,yeo-johnson,,,,0.8252275527217503,0.01243078508547246,True,0.001,empirical
+with_flags,Gaussian NB,yeo-johnson,,,,0.8250342050160328,0.012729167680703668,True,0.001,equal
+with_flags,Gaussian NB,yeo-johnson,,,,0.8277578265728259,0.013251656887642758,True,0.01,empirical
+with_flags,Gaussian NB,yeo-johnson,,,,0.8286825984346049,0.01307630058710515,True,0.01,equal
+with_flags,Gaussian NB,yeo-johnson,,,,0.8098200581020212,0.014895052239447482,True,0.1,empirical
+with_flags,Gaussian NB,yeo-johnson,,,,0.8114483741544923,0.014519660270742986,True,0.1,equal
+with_flags,Gaussian NB,yeo-johnson,,,,0.6431306776331862,0.008798011226083532,True,1.0,empirical
+with_flags,Gaussian NB,yeo-johnson,,,,0.6163748939559002,0.0075117354587592566,True,1.0,equal
+with_flags,Gaussian NB,quantile,,,,0.5404809452320797,0.0011727003452818166,False,1e-09,empirical
+with_flags,Gaussian NB,quantile,,,,0.5394981654431997,0.0015100124597814085,False,1e-09,equal
+with_flags,Gaussian NB,quantile,,,,0.5447621315072497,0.001998962816529046,False,1e-08,empirical
+with_flags,Gaussian NB,quantile,,,,0.5445047354440204,0.0019560626218494675,False,1e-08,equal
+with_flags,Gaussian NB,quantile,,,,0.5872316106987239,0.016431836627083606,False,1e-07,empirical
+with_flags,Gaussian NB,quantile,,,,0.5868545454840547,0.017219022810339574,False,1e-07,equal
+with_flags,Gaussian NB,quantile,,,,0.6737457675402635,0.013277829033402582,False,1e-06,empirical
+with_flags,Gaussian NB,quantile,,,,0.6732912820687164,0.013190854074976693,False,1e-06,equal
+with_flags,Gaussian NB,quantile,,,,0.7438215482015971,0.009445221322027223,False,1e-05,empirical
+with_flags,Gaussian NB,quantile,,,,0.7437809782930901,0.010015110587155183,False,1e-05,equal
+with_flags,Gaussian NB,quantile,,,,0.7895138178573609,0.009948822966141422,False,0.0001,empirical
+with_flags,Gaussian NB,quantile,,,,0.7894106851652685,0.009255470537383126,False,0.0001,equal
+with_flags,Gaussian NB,quantile,,,,0.8176283896387858,0.013878213820480089,False,0.001,empirical
+with_flags,Gaussian NB,quantile,,,,0.8167374607170569,0.014462248741695173,False,0.001,equal
+with_flags,Gaussian NB,quantile,,,,0.8269551322460366,0.01342833536407647,False,0.01,empirical
+with_flags,Gaussian NB,quantile,,,,0.8275624309633747,0.01343007966919954,False,0.01,equal
+with_flags,Gaussian NB,quantile,,,,0.814800781670591,0.014502537377901378,False,0.1,empirical
+with_flags,Gaussian NB,quantile,,,,0.8157646131898308,0.01413903198632825,False,0.1,equal
+with_flags,Gaussian NB,quantile,,,,0.5767615121978783,0.014392820419340402,False,1.0,empirical
+with_flags,Gaussian NB,quantile,,,,0.546757912394184,0.013563764748049625,False,1.0,equal
+with_flags,Gaussian NB,quantile,,,,0.5389444450047443,0.004969204342779699,True,1e-09,empirical
+with_flags,Gaussian NB,quantile,,,,0.5371861345355435,0.004983094454596398,True,1e-09,equal
+with_flags,Gaussian NB,quantile,,,,0.5445618447263565,0.0012120916761003593,True,1e-08,empirical
+with_flags,Gaussian NB,quantile,,,,0.543960222324467,0.0017872406450421018,True,1e-08,equal
+with_flags,Gaussian NB,quantile,,,,0.5455920410168866,0.0009039776604799167,True,1e-07,empirical
+with_flags,Gaussian NB,quantile,,,,0.5455081354335397,0.0008568033617208477,True,1e-07,equal
+with_flags,Gaussian NB,quantile,,,,0.5465996812807664,0.0018932771319122774,True,1e-06,empirical
+with_flags,Gaussian NB,quantile,,,,0.5466016229260646,0.0018957537319869919,True,1e-06,equal
+with_flags,Gaussian NB,quantile,,,,0.602289361327021,0.02696983972931205,True,1e-05,empirical
+with_flags,Gaussian NB,quantile,,,,0.6021345534476411,0.026289205959777552,True,1e-05,equal
+with_flags,Gaussian NB,quantile,,,,0.7254099220633764,0.013865908170322735,True,0.0001,empirical
+with_flags,Gaussian NB,quantile,,,,0.7241190781557243,0.013135430479794838,True,0.0001,equal
+with_flags,Gaussian NB,quantile,,,,0.8037832612323191,0.014943958075873787,True,0.001,empirical
+with_flags,Gaussian NB,quantile,,,,0.8042642021416022,0.014790093501723977,True,0.001,equal
+with_flags,Gaussian NB,quantile,,,,0.8289713299108177,0.013644832897445081,True,0.01,empirical
+with_flags,Gaussian NB,quantile,,,,0.8289203841572205,0.013741298851497212,True,0.01,equal
+with_flags,Gaussian NB,quantile,,,,0.8243283657369312,0.010399655536354642,True,0.1,empirical
+with_flags,Gaussian NB,quantile,,,,0.825084730739003,0.009976108260511587,True,0.1,equal
+with_flags,Gaussian NB,quantile,,,,0.6021715977112431,0.014338300828812519,True,1.0,empirical
+with_flags,Gaussian NB,quantile,,,,0.5599061185208608,0.013670268647813812,True,1.0,equal
+no_flags,KNN,yeo-johnson,Manhattan,5.0,uniform,0.6934818689192779,0.00918146372365647,,,
+no_flags,KNN,yeo-johnson,Manhattan,5.0,distance,0.6881883313170147,0.010688484315181462,,,
+no_flags,KNN,yeo-johnson,Manhattan,9.0,uniform,0.6937204800814517,0.011792927130101428,,,
+no_flags,KNN,yeo-johnson,Manhattan,9.0,distance,0.6898288365655698,0.012616904583536757,,,
+no_flags,KNN,yeo-johnson,Manhattan,11.0,uniform,0.6922033455806018,0.012060008077130919,,,
+no_flags,KNN,yeo-johnson,Manhattan,11.0,distance,0.6909712133930538,0.012376322250466231,,,
+no_flags,KNN,yeo-johnson,Manhattan,15.0,uniform,0.6980086615420676,0.007650156567052212,,,
+no_flags,KNN,yeo-johnson,Manhattan,15.0,distance,0.6962837764318406,0.010549445461826219,,,
+no_flags,KNN,yeo-johnson,Manhattan,21.0,uniform,0.6987978944160388,0.00906830408779909,,,
+no_flags,KNN,yeo-johnson,Manhattan,21.0,distance,0.6956350628910266,0.009652296231158815,,,
+no_flags,KNN,yeo-johnson,Manhattan,31.0,uniform,0.6931746797133845,0.009513349912310834,,,
+no_flags,KNN,yeo-johnson,Manhattan,31.0,distance,0.693606775010738,0.009363892612217805,,,
+no_flags,KNN,yeo-johnson,Euclidean,5.0,uniform,0.6802797326883551,0.008624058473463946,,,
+no_flags,KNN,yeo-johnson,Euclidean,5.0,distance,0.6802579685435672,0.008445211144636533,,,
+no_flags,KNN,yeo-johnson,Euclidean,9.0,uniform,0.6877971167393299,0.008202117240130785,,,
+no_flags,KNN,yeo-johnson,Euclidean,9.0,distance,0.6835518528321869,0.008019000632483548,,,
+no_flags,KNN,yeo-johnson,Euclidean,11.0,uniform,0.6862066434184124,0.008713757682704737,,,
+no_flags,KNN,yeo-johnson,Euclidean,11.0,distance,0.6839669798559528,0.012086678748999557,,,
+no_flags,KNN,yeo-johnson,Euclidean,15.0,uniform,0.6892844056352918,0.012322588432749719,,,
+no_flags,KNN,yeo-johnson,Euclidean,15.0,distance,0.6848787453953196,0.011489814339221393,,,
+no_flags,KNN,yeo-johnson,Euclidean,21.0,uniform,0.6893385789170332,0.009226672974810323,,,
+no_flags,KNN,yeo-johnson,Euclidean,21.0,distance,0.688049920965492,0.009300199539067702,,,
+no_flags,KNN,yeo-johnson,Euclidean,31.0,uniform,0.687926301465567,0.009252081674315165,,,
+no_flags,KNN,yeo-johnson,Euclidean,31.0,distance,0.6879047438679374,0.009733115249030328,,,
+no_flags,KNN,yeo-johnson,Mahalanobis,5.0,uniform,0.6728301664210756,0.01318989772625996,,,
+no_flags,KNN,yeo-johnson,Mahalanobis,5.0,distance,0.669973019576409,0.014871513799431642,,,
+no_flags,KNN,yeo-johnson,Mahalanobis,9.0,uniform,0.678023237644373,0.008941203759131006,,,
+no_flags,KNN,yeo-johnson,Mahalanobis,9.0,distance,0.6742045834734021,0.01431570290624647,,,
+no_flags,KNN,yeo-johnson,Mahalanobis,11.0,uniform,0.6776070894119388,0.01034955350222913,,,
+no_flags,KNN,yeo-johnson,Mahalanobis,11.0,distance,0.676685298318227,0.012867850329116533,,,
+no_flags,KNN,yeo-johnson,Mahalanobis,15.0,uniform,0.6785502911968722,0.019390695248680524,,,
+no_flags,KNN,yeo-johnson,Mahalanobis,15.0,distance,0.6742650524954341,0.018314867588406267,,,
+no_flags,KNN,yeo-johnson,Mahalanobis,21.0,uniform,0.6822040177683417,0.01564331021811947,,,
+no_flags,KNN,yeo-johnson,Mahalanobis,21.0,distance,0.6791514920070678,0.017263020399974193,,,
+no_flags,KNN,yeo-johnson,Mahalanobis,31.0,uniform,0.6799915848228715,0.016137219767951617,,,
+no_flags,KNN,yeo-johnson,Mahalanobis,31.0,distance,0.6778106613091192,0.018324755812480196,,,
+no_flags,KNN,quantile,Manhattan,5.0,uniform,0.6919755303425104,0.009515904405277905,,,
+no_flags,KNN,quantile,Manhattan,5.0,distance,0.6893435471938236,0.007098655391113893,,,
+no_flags,KNN,quantile,Manhattan,9.0,uniform,0.7031134440394547,0.007107588558656912,,,
+no_flags,KNN,quantile,Manhattan,9.0,distance,0.6980387440820823,0.004815073284409326,,,
+no_flags,KNN,quantile,Manhattan,11.0,uniform,0.701140605718136,0.01078829029345754,,,
+no_flags,KNN,quantile,Manhattan,11.0,distance,0.7002794112200184,0.009308979725288984,,,
+no_flags,KNN,quantile,Manhattan,15.0,uniform,0.7014116773502584,0.007524412827463585,,,
+no_flags,KNN,quantile,Manhattan,15.0,distance,0.7024478317931278,0.009320446529613224,,,
+no_flags,KNN,quantile,Manhattan,21.0,uniform,0.7011960243689088,0.010051506408654372,,,
+no_flags,KNN,quantile,Manhattan,21.0,distance,0.7000846016633597,0.008656038023054462,,,
+no_flags,KNN,quantile,Manhattan,31.0,uniform,0.6973983893472508,0.011364849765234705,,,
+no_flags,KNN,quantile,Manhattan,31.0,distance,0.6962238332533326,0.011470463747674397,,,
+no_flags,KNN,quantile,Euclidean,5.0,uniform,0.6844641311149958,0.008133359067939416,,,
+no_flags,KNN,quantile,Euclidean,5.0,distance,0.6847134611262977,0.011831047545594248,,,
+no_flags,KNN,quantile,Euclidean,9.0,uniform,0.694460734546479,0.00957528810819477,,,
+no_flags,KNN,quantile,Euclidean,9.0,distance,0.6901285052067663,0.008701568177482692,,,
+no_flags,KNN,quantile,Euclidean,11.0,uniform,0.6919711122619068,0.013572295865305693,,,
+no_flags,KNN,quantile,Euclidean,11.0,distance,0.6900359195813938,0.012987728406609809,,,
+no_flags,KNN,quantile,Euclidean,15.0,uniform,0.6924681762051914,0.006410018488293792,,,
+no_flags,KNN,quantile,Euclidean,15.0,distance,0.6888988156958293,0.008259667018335597,,,
+no_flags,KNN,quantile,Euclidean,21.0,uniform,0.6911326846796692,0.011601693154158928,,,
+no_flags,KNN,quantile,Euclidean,21.0,distance,0.6884988039327565,0.010411235284146772,,,
+no_flags,KNN,quantile,Euclidean,31.0,uniform,0.6843445403362922,0.011712131914066866,,,
+no_flags,KNN,quantile,Euclidean,31.0,distance,0.6843211225880491,0.010290143237986264,,,
+no_flags,KNN,quantile,Mahalanobis,5.0,uniform,0.6652329707173137,0.014695789202770619,,,
+no_flags,KNN,quantile,Mahalanobis,5.0,distance,0.6613865025679051,0.014856111456404433,,,
+no_flags,KNN,quantile,Mahalanobis,9.0,uniform,0.6688806895536532,0.014938510197164431,,,
+no_flags,KNN,quantile,Mahalanobis,9.0,distance,0.6653136430464011,0.015350603596027126,,,
+no_flags,KNN,quantile,Mahalanobis,11.0,uniform,0.6715735117799396,0.014060384685452168,,,
+no_flags,KNN,quantile,Mahalanobis,11.0,distance,0.6669464959273467,0.013592845715049217,,,
+no_flags,KNN,quantile,Mahalanobis,15.0,uniform,0.6722190614561356,0.010369428110769033,,,
+no_flags,KNN,quantile,Mahalanobis,15.0,distance,0.6697519108077248,0.009460921637434746,,,
+no_flags,KNN,quantile,Mahalanobis,21.0,uniform,0.6664420626318674,0.011022937240641746,,,
+no_flags,KNN,quantile,Mahalanobis,21.0,distance,0.6647111703343069,0.009493595674343804,,,
+no_flags,KNN,quantile,Mahalanobis,31.0,uniform,0.6604072270369127,0.0057533664903151125,,,
+no_flags,KNN,quantile,Mahalanobis,31.0,distance,0.6594501828690895,0.00800823766696676,,,
+no_flags,Gaussian NB,yeo-johnson,,,,0.6085616314531678,0.012186226909045708,False,1e-09,empirical
+no_flags,Gaussian NB,yeo-johnson,,,,0.6073941927964512,0.011932278935091642,False,1e-09,equal
+no_flags,Gaussian NB,yeo-johnson,,,,0.6085616314531678,0.012186226909045708,False,1e-08,empirical
+no_flags,Gaussian NB,yeo-johnson,,,,0.6073941927964512,0.011932278935091642,False,1e-08,equal
+no_flags,Gaussian NB,yeo-johnson,,,,0.6085616314531678,0.012186226909045708,False,1e-07,empirical
+no_flags,Gaussian NB,yeo-johnson,,,,0.6073941927964512,0.011932278935091642,False,1e-07,equal
+no_flags,Gaussian NB,yeo-johnson,,,,0.6085616314531678,0.012186226909045708,False,1e-06,empirical
+no_flags,Gaussian NB,yeo-johnson,,,,0.6073941927964512,0.011932278935091642,False,1e-06,equal
+no_flags,Gaussian NB,yeo-johnson,,,,0.6085616314531678,0.012186226909045708,False,1e-05,empirical
+no_flags,Gaussian NB,yeo-johnson,,,,0.6073941927964512,0.011932278935091642,False,1e-05,equal
+no_flags,Gaussian NB,yeo-johnson,,,,0.6085616314531678,0.012186226909045708,False,0.0001,empirical
+no_flags,Gaussian NB,yeo-johnson,,,,0.6073941927964512,0.011932278935091642,False,0.0001,equal
+no_flags,Gaussian NB,yeo-johnson,,,,0.6086203221349177,0.012110713445074172,False,0.001,empirical
+no_flags,Gaussian NB,yeo-johnson,,,,0.6074399514403969,0.012625028659971997,False,0.001,equal
+no_flags,Gaussian NB,yeo-johnson,,,,0.6081508709786906,0.012430674671214895,False,0.01,empirical
+no_flags,Gaussian NB,yeo-johnson,,,,0.6068454162097604,0.012772397967862788,False,0.01,equal
+no_flags,Gaussian NB,yeo-johnson,,,,0.5996149090024805,0.010360593136607752,False,0.1,empirical
+no_flags,Gaussian NB,yeo-johnson,,,,0.5967818240096647,0.011050374199035857,False,0.1,equal
+no_flags,Gaussian NB,yeo-johnson,,,,0.5311624068630426,0.004998843619651954,False,1.0,empirical
+no_flags,Gaussian NB,yeo-johnson,,,,0.513270816962111,0.008588782746096266,False,1.0,equal
+no_flags,Gaussian NB,yeo-johnson,,,,0.6260966085475816,0.011079344519271487,True,1e-09,empirical
+no_flags,Gaussian NB,yeo-johnson,,,,0.622307392740727,0.010913014943037936,True,1e-09,equal
+no_flags,Gaussian NB,yeo-johnson,,,,0.6260966085475816,0.011079344519271487,True,1e-08,empirical
+no_flags,Gaussian NB,yeo-johnson,,,,0.622307392740727,0.010913014943037936,True,1e-08,equal
+no_flags,Gaussian NB,yeo-johnson,,,,0.6260966085475816,0.011079344519271487,True,1e-07,empirical
+no_flags,Gaussian NB,yeo-johnson,,,,0.622307392740727,0.010913014943037936,True,1e-07,equal
+no_flags,Gaussian NB,yeo-johnson,,,,0.6260966085475816,0.011079344519271487,True,1e-06,empirical
+no_flags,Gaussian NB,yeo-johnson,,,,0.622307392740727,0.010913014943037936,True,1e-06,equal
+no_flags,Gaussian NB,yeo-johnson,,,,0.6260966085475816,0.011079344519271487,True,1e-05,empirical
+no_flags,Gaussian NB,yeo-johnson,,,,0.622307392740727,0.010913014943037936,True,1e-05,equal
+no_flags,Gaussian NB,yeo-johnson,,,,0.6259914064211448,0.011114695784240191,True,0.0001,empirical
+no_flags,Gaussian NB,yeo-johnson,,,,0.622307392740727,0.010913014943037936,True,0.0001,equal
+no_flags,Gaussian NB,yeo-johnson,,,,0.6259914064211448,0.011114695784240191,True,0.001,empirical
+no_flags,Gaussian NB,yeo-johnson,,,,0.6224496478919087,0.011179321285416072,True,0.001,equal
+no_flags,Gaussian NB,yeo-johnson,,,,0.6256517026950307,0.011613696965322702,True,0.01,empirical
+no_flags,Gaussian NB,yeo-johnson,,,,0.622024449662664,0.01102932136711051,True,0.01,equal
+no_flags,Gaussian NB,yeo-johnson,,,,0.6163759967180023,0.012077460732870214,True,0.1,empirical
+no_flags,Gaussian NB,yeo-johnson,,,,0.6095502832359277,0.011793385946551367,True,0.1,equal
+no_flags,Gaussian NB,yeo-johnson,,,,0.549144511061425,0.008108693463222917,True,1.0,empirical
+no_flags,Gaussian NB,yeo-johnson,,,,0.5226799168375703,0.00937423723303459,True,1.0,equal
+no_flags,Gaussian NB,quantile,,,,0.6296413701978137,0.0056642595820223405,False,1e-09,empirical
+no_flags,Gaussian NB,quantile,,,,0.6263633680187588,0.010570064968926735,False,1e-09,equal
+no_flags,Gaussian NB,quantile,,,,0.6296413701978137,0.0056642595820223405,False,1e-08,empirical
+no_flags,Gaussian NB,quantile,,,,0.6263633680187588,0.010570064968926735,False,1e-08,equal
+no_flags,Gaussian NB,quantile,,,,0.6296413701978137,0.0056642595820223405,False,1e-07,empirical
+no_flags,Gaussian NB,quantile,,,,0.6263633680187588,0.010570064968926735,False,1e-07,equal
+no_flags,Gaussian NB,quantile,,,,0.6296413701978137,0.0056642595820223405,False,1e-06,empirical
+no_flags,Gaussian NB,quantile,,,,0.6263633680187588,0.010570064968926735,False,1e-06,equal
+no_flags,Gaussian NB,quantile,,,,0.6296413701978137,0.0056642595820223405,False,1e-05,empirical
+no_flags,Gaussian NB,quantile,,,,0.6263633680187588,0.010570064968926735,False,1e-05,equal
+no_flags,Gaussian NB,quantile,,,,0.6296413701978137,0.0056642595820223405,False,0.0001,empirical
+no_flags,Gaussian NB,quantile,,,,0.6261297576470919,0.010611423791561192,False,0.0001,equal
+no_flags,Gaussian NB,quantile,,,,0.629483626422237,0.005416895486480967,False,0.001,empirical
+no_flags,Gaussian NB,quantile,,,,0.6257454532933554,0.010384730393242938,False,0.001,equal
+no_flags,Gaussian NB,quantile,,,,0.6279817219214657,0.00779886196434684,False,0.01,empirical
+no_flags,Gaussian NB,quantile,,,,0.6244407469978933,0.011126497067176343,False,0.01,equal
+no_flags,Gaussian NB,quantile,,,,0.6173134895707377,0.014202350063918345,False,0.1,empirical
+no_flags,Gaussian NB,quantile,,,,0.6070000312795502,0.014128669066900681,False,0.1,equal
+no_flags,Gaussian NB,quantile,,,,0.5137748463781644,0.013482686909923927,False,1.0,empirical
+no_flags,Gaussian NB,quantile,,,,0.48686490994331033,0.013033138558916293,False,1.0,equal
+no_flags,Gaussian NB,quantile,,,,0.64136325459567,0.01132251034782015,True,1e-09,empirical
+no_flags,Gaussian NB,quantile,,,,0.6350415049978675,0.011982361854886206,True,1e-09,equal
+no_flags,Gaussian NB,quantile,,,,0.64136325459567,0.01132251034782015,True,1e-08,empirical
+no_flags,Gaussian NB,quantile,,,,0.6350415049978675,0.011982361854886206,True,1e-08,equal
+no_flags,Gaussian NB,quantile,,,,0.64136325459567,0.01132251034782015,True,1e-07,empirical
+no_flags,Gaussian NB,quantile,,,,0.6350415049978675,0.011982361854886206,True,1e-07,equal
+no_flags,Gaussian NB,quantile,,,,0.64136325459567,0.01132251034782015,True,1e-06,empirical
+no_flags,Gaussian NB,quantile,,,,0.6350415049978675,0.011982361854886206,True,1e-06,equal
+no_flags,Gaussian NB,quantile,,,,0.64136325459567,0.01132251034782015,True,1e-05,empirical
+no_flags,Gaussian NB,quantile,,,,0.6350415049978675,0.011982361854886206,True,1e-05,equal
+no_flags,Gaussian NB,quantile,,,,0.6410783796115791,0.01155798462200666,True,0.0001,empirical
+no_flags,Gaussian NB,quantile,,,,0.6348650741670984,0.011887334334204141,True,0.0001,equal
+no_flags,Gaussian NB,quantile,,,,0.6409743959036182,0.0113759841657682,True,0.001,empirical
+no_flags,Gaussian NB,quantile,,,,0.6342924534530205,0.011627258517266351,True,0.001,equal
+no_flags,Gaussian NB,quantile,,,,0.6412216380871996,0.010452010777490528,True,0.01,empirical
+no_flags,Gaussian NB,quantile,,,,0.6338639318167802,0.009786225750764588,True,0.01,equal
+no_flags,Gaussian NB,quantile,,,,0.6265702057251255,0.007587316315257753,True,0.1,empirical
+no_flags,Gaussian NB,quantile,,,,0.6174064955041569,0.011062841303411916,True,0.1,equal
+no_flags,Gaussian NB,quantile,,,,0.5201556931453525,0.01577796838761043,True,1.0,empirical
+no_flags,Gaussian NB,quantile,,,,0.4803078765683389,0.01199206268268542,True,1.0,equal

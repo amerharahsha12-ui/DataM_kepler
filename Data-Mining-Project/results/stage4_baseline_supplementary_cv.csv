@@ -1,0 +1,13 @@
+Setting,Model,Variant,CV Macro-F1 mean,CV Macro-F1 std
+with_flags,KNN,baseline (StandardScaler),0.801458082412833,0.010238705836072863
+with_flags,KNN,without redundant attributes,0.7947147135031712,0.0061867936745582655
+with_flags,KNN,power transform,0.8005765364221122,0.007155834682912173
+with_flags,Gaussian NB,baseline (StandardScaler),0.6779436754487088,0.012660018853003331
+with_flags,Gaussian NB,without redundant attributes,0.6998331943579538,0.015085377384024623
+with_flags,Gaussian NB,power transform,0.8238173602752725,0.015357063270952757
+no_flags,KNN,baseline (StandardScaler),0.6481715578583926,0.006478474377584333
+no_flags,KNN,without redundant attributes,0.6357638494871976,0.005528947861162953
+no_flags,KNN,power transform,0.6980086615420676,0.007650156567052212
+no_flags,Gaussian NB,baseline (StandardScaler),0.4080179424265654,0.016782793008205222
+no_flags,Gaussian NB,without redundant attributes,0.41963816838112855,0.014236582446137026
+no_flags,Gaussian NB,power transform,0.6085616314531678,0.012186226909045708
