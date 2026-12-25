@@ -1,28 +1,36 @@
-Data maining Project
-Project Overview
+# Stage 1: Data Cleaning
 
-This part focuses on cleaning and preparing raw data for analysis.
+This stage turns the raw NASA Kepler table into a clean dataset for the next stages.
 
-Tools Used:
-Python
-Pandas
-VS Code
-Kaggle
-GitHub
+## Files
 
-Project Steps:
-Imported the original dataset.
-Explored the data.
-Identified missing values.
-Removed duplicate records.
-Cleaned and prepared the dataset.
-Exported the cleaned dataset.
+| File | Description |
+|---|---|
+| `../data/raw data.csv` | Original dataset (9,564 rows, 50 columns) |
+| `../data/kepler_cleaned_final.csv` | Cleaned dataset (9,198 rows, 43 columns) |
+| `data-cleaning-fixed.ipynb` | Cleaning notebook with explanations and output |
+| `data_cleaning.py` | The same cleaning code as a script |
 
-Project Files:
-original_data.csv: Original dataset.
-cleaned_data.csv: Cleaned dataset.
-cleaning.py: Python cleaning code.
-data_cleaning.ipynb: Data exploration notebook.
+## Steps
 
-Results:
-The dataset was cleaned and prepared for further analysis.
+1. Drop 7 columns, including `koi_score`, `koi_pdisposition` and `kepler_name`, which leak the answer.
+2. Check duplicates without the unique ID columns (0 found).
+3. Remove 2 rows with invalid values.
+4. Remove 364 rows with missing core values.
+5. Save, reopen and validate the file.
+
+The 1,529 missing values left in the error-margin columns are filled in Stage 2, after the train/test split, to prevent data leakage.
+
+## Limitation
+
+The removed rows are not spread evenly: 5.99% of FALSE POSITIVE, 2.85% of CANDIDATE and 0.04% of CONFIRMED.
+
+## Run
+
+From this folder:
+
+```
+python data_cleaning.py
+```
+
+Tools: Python, pandas.

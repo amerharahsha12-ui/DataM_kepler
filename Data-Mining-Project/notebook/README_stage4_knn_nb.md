@@ -72,15 +72,13 @@ All models take **raw** features (`kepler_test_raw.csv`), not the scaled file. C
 
 1. **Leakage:** the `koi_fpflag_*` columns come from the vetting process that also assigns the
    label. In TRAIN, 98 % of the rows with a raised flag are FALSE POSITIVE. Report both settings.
-2. **Stage 3 results:** this branch contains the updated Stage 3 files of 25 December 2026.
+2. **Stage 3 results:** the repository contains the updated Stage 3 files of 25 December 2026.
    `stage3_summary.csv`, the saved models and `kepler-dt-rf.ipynb` now agree (Decision Tree with
-   flags: test Macro-F1 0.8431). Stage 5 results computed before this update must be rerun.
+   flags: test Macro-F1 0.8431). Stage 5 was rerun after this update.
 3. **CV scores are only approximately comparable with Stage 3**, because the folds can differ
    between scikit-learn versions. Test scores are directly comparable.
 4. **Class imbalance:** no resampling. Macro-F1 is optimized, and equal class priors were tested for
    Naive Bayes (not selected).
 5. **Imputation:** the shared raw files were imputed with medians of all of TRAIN. Refitting the
    medians inside each fold changed Macro-F1 by at most 0.0004.
-6. **Cleaned file:** the split files contain the 9,198 rows of `kepler_cleaned_final.csv` from branch
-   `data_claening_by_malek_fixed`. The copy in this branch is the older one with 9,200 rows.
-   This does not affect the models.
+6. **Cleaned file:** the split files contain the 9,198 rows of `kepler_cleaned_final.csv`.
