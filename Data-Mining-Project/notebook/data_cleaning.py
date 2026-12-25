@@ -1,14 +1,31 @@
+"""
+Data Cleaning (Kepler KOI)
 
+Changes vs. the previous version:
+  1. NO imputation here. Missing values in the 20 error-margin columns are left
+     as NaN and imputed in Stage 2 AFTER the train/test split (prevents leakage).
+  2. Duplicate check ignores the unique ID columns (rowid, kepoi_name),
+     otherwise it always returns 0.
+  3. The input-file search ignores a previous output file and, in the fallback
+     search, requires the raw-only columns (koi_score, koi_pdisposition, ...).
+  4. Class distribution is printed before/after dropping rows with missing
+     core values (to document a possible bias, as a limitation in the report).
+"""
 from pathlib import Path
 import pandas as pd
 
 
 FILE_NAME = "cumulative.csv"
+OUTPUT_NAME = "kepler_cleaned_final.csv"
+
+# Columns that exist only in the RAW file (removed during cleaning)
+RAW_ONLY_COLUMNS = {"koi_score", "koi_pdisposition", "kepler_name"}
 
 
 def find_input_file():
     search_roots = [
         Path.cwd(),
+        Path.cwd().parent / "data",
         Path("/kaggle/input"),
         Path("/kaggle/working"),
         Path("/mnt/data"),
@@ -21,8 +38,8 @@ def find_input_file():
     for root in search_roots:
         if root.is_dir():
             try:
-                for path in root.rglob("*"):
-                    if path.is_file() and path.suffix.lower() == ".csv":
+                for path in root.rglob("*.csv"):
+                    if path.is_file():
                         resolved_path = path.resolve()
                         if resolved_path not in seen_paths:
                             seen_paths.add(resolved_path)
@@ -30,11 +47,14 @@ def find_input_file():
             except (PermissionError, OSError):
                 continue
 
+    # Never re-clean our own output
+    csv_files = [p for p in csv_files if p.name.lower() != OUTPUT_NAME.lower()]
+
     for path in csv_files:
         if path.name.lower() == FILE_NAME.lower():
             return path
 
-    required_columns = set(FINAL_COLUMNS)
+    required_columns = set(FINAL_COLUMNS) | RAW_ONLY_COLUMNS
     for path in csv_files:
         try:
             columns = set(pd.read_csv(path, nrows=0).columns)
@@ -48,9 +68,8 @@ def find_input_file():
         available_files = "No CSV files were found in the searched folders."
 
     raise FileNotFoundError(
-        "The Kepler dataset could not be found. Attach or upload the original "
-        "CSV dataset, then run the code again. The file can have any name, but "
-        "it must contain the required Kepler columns.\n\n"
+        "The raw Kepler dataset could not be found. Put the original CSV "
+        "(cumulative.csv) in the working folder and run again.\n\n"
         "CSV files found:\n" + available_files
     )
 
@@ -102,13 +121,16 @@ NUMERIC_COLUMNS = [
     if col not in ID_COLUMNS + [TARGET_COLUMN]
 ]
 
+# Columns used for the duplicate check (IDs are unique per row by design)
+DUPLICATE_SUBSET = [c for c in FINAL_COLUMNS if c not in ("rowid", "kepoi_name")]
+
 
 def find_invalid_rows(data):
     invalid = pd.Series(False, index=data.index)
 
     positive_columns = [
         "koi_period", "koi_duration", "koi_prad", "koi_teq",
-        "koi_steff", "koi_srad",
+        "koi_steff", "koi_srad", "koi_model_snr",
     ]
     for column in positive_columns:
         invalid |= data[column].notna() & (data[column] <= 0)
@@ -128,19 +150,29 @@ def find_invalid_rows(data):
     valid_labels = {"CONFIRMED", "CANDIDATE", "FALSE POSITIVE"}
     invalid |= data[TARGET_COLUMN].notna() & ~data[TARGET_COLUMN].isin(valid_labels)
 
-    return invalid.fillna(False)
+    return invalid
+
+
+def class_table(series):
+    counts = series.value_counts()
+    return pd.DataFrame({
+        "Count": counts,
+        "Percent": (counts / counts.sum() * 100).round(2),
+    })
 
 
 def main():
     input_path = find_input_file()
     if Path("/kaggle/working").exists():
-        output_path = Path("/kaggle/working/kepler_cleaned_final.csv")
+        output_path = Path("/kaggle/working") / OUTPUT_NAME
     elif Path("/mnt/data").exists():
-        output_path = Path("/mnt/data/kepler_cleaned_final.csv")
+        output_path = Path("/mnt/data") / OUTPUT_NAME
+    elif (Path.cwd().parent / "data").exists():
+        output_path = Path.cwd().parent / "data" / OUTPUT_NAME
     else:
-        output_path = Path.cwd() / "kepler_cleaned_final.csv"
+        output_path = Path.cwd() / OUTPUT_NAME
 
-    print("Data file found:", input_path)
+    print("Data file found:", input_path.name)
     data = pd.read_csv(input_path, low_memory=False)
 
     rows_before = len(data)
@@ -161,31 +193,27 @@ def main():
     for column in NUMERIC_COLUMNS:
         data[column] = pd.to_numeric(data[column], errors="coerce")
 
-    duplicates_removed = int(data.duplicated().sum())
-    data = data.drop_duplicates().copy()
-
+    # Keep only the final columns, THEN check duplicates (ignoring unique IDs)
     columns_removed = [col for col in original_columns if col not in FINAL_COLUMNS]
     data = data[FINAL_COLUMNS].copy()
+
+    duplicates_removed = int(data.duplicated(subset=DUPLICATE_SUBSET).sum())
+    data = data.drop_duplicates(subset=DUPLICATE_SUBSET).copy()
 
     invalid_mask = find_invalid_rows(data)
     invalid_rows_removed = int(invalid_mask.sum())
     data = data.loc[~invalid_mask].copy()
 
+    # Drop rows with missing values in the core columns
+    dist_before_drop = class_table(data[TARGET_COLUMN])
     rows_before_missing = len(data)
     data = data.dropna(subset=CORE_REQUIRED_COLUMNS).copy()
     missing_core_rows_removed = rows_before_missing - len(data)
+    dist_after_drop = class_table(data[TARGET_COLUMN])
 
-    missing_error_values_before = int(data[ERROR_COLUMNS].isna().sum().sum())
-    medians_used = {}
-
-    for column in ERROR_COLUMNS:
-        median_value = data[column].median()
-        if pd.isna(median_value):
-            raise ValueError(
-                f"Cannot calculate the median for column {column} because it is entirely empty."
-            )
-        medians_used[column] = median_value
-        data[column] = data[column].fillna(median_value)
+    # NOTE: NO imputation here. Error-margin columns keep their NaN values;
+    # Stage 2 imputes them with medians computed on the TRAIN split only.
+    missing_error_values = int(data[ERROR_COLUMNS].isna().sum().sum())
 
     data = data[FINAL_COLUMNS].reset_index(drop=True)
     output_path.parent.mkdir(parents=True, exist_ok=True)
@@ -193,13 +221,18 @@ def main():
 
     saved_data = pd.read_csv(output_path, low_memory=False)
 
+    # ---- Validation ----
+    non_error_columns = [c for c in FINAL_COLUMNS if c not in ERROR_COLUMNS]
     assert saved_data.shape == data.shape, "The saved file dimensions do not match!"
-    assert saved_data.isna().sum().sum() == 0, "Missing values still exist!"
-    assert not saved_data.duplicated().any(), "Duplicate records still exist!"
+    assert saved_data[non_error_columns].isna().sum().sum() == 0, \
+        "Missing values exist outside the error-margin columns!"
+    assert int(saved_data[ERROR_COLUMNS].isna().sum().sum()) == missing_error_values, \
+        "Unexpected change in missing values of error columns!"
+    assert not saved_data.duplicated(subset=DUPLICATE_SUBSET).any(), \
+        "Duplicate records still exist!"
     assert all(col in saved_data.columns for col in ID_COLUMNS), "An ID column is missing!"
     assert TARGET_COLUMN in saved_data.columns, "The target column is missing!"
     assert saved_data["rowid"].is_unique, "Duplicate rowid values exist!"
-    assert len(ERROR_COLUMNS) == 20, "The number of error-margin columns is incorrect!"
     assert all(col in saved_data.columns for col in ERROR_COLUMNS)
 
     rows_after = len(saved_data)
@@ -207,7 +240,7 @@ def main():
     total_rows_removed = rows_before - rows_after
 
     print("\n========== Cleaning Report ==========")
-    print(f"Duplicate records removed: {duplicates_removed:,}")
+    print(f"Duplicate records removed (ignoring rowid/kepoi_name): {duplicates_removed:,}")
     print(f"Rows removed due to invalid values: {invalid_rows_removed:,}")
     print(f"Rows removed due to missing values in required columns: {missing_core_rows_removed:,}")
     print(f"Total rows removed: {total_rows_removed:,}")
@@ -220,18 +253,23 @@ def main():
         print(" -", column)
 
     print(f"\nError-margin columns retained: {len(ERROR_COLUMNS)}")
-    print(f"Missing values imputed with the median: {missing_error_values_before:,}")
-    print(f"Missing values after cleaning: {int(saved_data.isna().sum().sum()):,}")
+    print(f"Missing values left as NaN in error columns: {missing_error_values:,}")
+    print("  (to be imputed in Stage 2 AFTER the train/test split)")
+    print(f"Missing values outside error columns: "
+          f"{int(saved_data[non_error_columns].isna().sum().sum()):,}")
 
-    print("\nTarget class distribution:")
-    print(saved_data[TARGET_COLUMN].value_counts().to_string())
+    print("\nClass distribution BEFORE dropping rows with missing core values:")
+    print(dist_before_drop.to_string())
+    print("\nClass distribution AFTER dropping rows with missing core values:")
+    print(dist_after_drop.to_string())
 
     print("\n========== After Cleaning ==========")
     print(f"Final dataset size: {rows_after:,} records × {columns_after:,} columns")
     print("Retained ID columns:", ", ".join(ID_COLUMNS))
     print("Retained target column:", TARGET_COLUMN)
-    print("Final file saved to:", output_path.resolve())
+    print("Final file saved to:", output_path.name)
     print("\nThe file was reopened and all validation checks passed.")
+    return output_path
 
 
 if __name__ == "__main__":
