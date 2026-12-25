@@ -6,8 +6,8 @@ Main notebook: `EDA_and_Preprocessing_Fixed.ipynb`
 
 | File | Use |
 |---|---|
-| `kepler_train_raw.csv`, `kepler_test_raw.csv` | Not scaled, for Decision Tree and Random Forest |
-| `kepler_train_scaled.csv`, `kepler_test_scaled.csv` | Standard-scaled, for KNN and Naive Bayes |
+| `kepler_train_raw.csv`, `kepler_test_raw.csv` | Filled, not scaled. Used for training in Stages 3 and 4 |
+| `kepler_train_scaled.csv`, `kepler_test_scaled.csv` | Standard-scaled, for distance-based models. Stage 4 does its own scaling inside each fold |
 | `kepler_train_groups.csv`, `kepler_test_groups.csv` | Star ID (`kepid`) of each row, for grouped cross-validation |
 | `preprocessing_objects.joblib` | Fitted imputer, scaler and label encoder |
 
