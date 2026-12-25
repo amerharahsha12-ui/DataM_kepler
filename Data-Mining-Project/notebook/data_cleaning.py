@@ -25,6 +25,7 @@ RAW_ONLY_COLUMNS = {"koi_score", "koi_pdisposition", "kepler_name"}
 def find_input_file():
     search_roots = [
         Path.cwd(),
+        Path.cwd().parent / "data",
         Path("/kaggle/input"),
         Path("/kaggle/working"),
         Path("/mnt/data"),
@@ -166,10 +167,12 @@ def main():
         output_path = Path("/kaggle/working") / OUTPUT_NAME
     elif Path("/mnt/data").exists():
         output_path = Path("/mnt/data") / OUTPUT_NAME
+    elif (Path.cwd().parent / "data").exists():
+        output_path = Path.cwd().parent / "data" / OUTPUT_NAME
     else:
         output_path = Path.cwd() / OUTPUT_NAME
 
-    print("Data file found:", input_path)
+    print("Data file found:", input_path.name)
     data = pd.read_csv(input_path, low_memory=False)
 
     rows_before = len(data)
@@ -264,8 +267,9 @@ def main():
     print(f"Final dataset size: {rows_after:,} records × {columns_after:,} columns")
     print("Retained ID columns:", ", ".join(ID_COLUMNS))
     print("Retained target column:", TARGET_COLUMN)
-    print("Final file saved to:", output_path.resolve())
+    print("Final file saved to:", output_path.name)
     print("\nThe file was reopened and all validation checks passed.")
+    return output_path
 
 
 if __name__ == "__main__":
